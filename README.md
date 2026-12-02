@@ -1,3 +1,5 @@
+[![make.fun](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6) [![rank](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/tylauj37/most-honest-warning-label/rank.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6) [![reward](https://make.fun/badge/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6/tylauj37/most-honest-warning-label/reward.svg)](https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
+
 # The Most Honest Warning Label for Humans
 
 Entry for the make.fun Mini bounty "The Most Honest Warning Label for Humans".
@@ -19,6 +21,5 @@ python3 main.py
 
 ## Status
 
-- Program + MIT LICENSE ready in this folder.
-- Still needed to submit: a public GitHub repo (created after Dec 3, 00:16),
-  the build transcripts, and the wallet signature on make.fun.
+- Program + MIT LICENSE in this repo.
+- Public repo created after Dec 3, 00:16; entry in progress on make.fun.
